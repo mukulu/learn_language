@@ -1,24 +1,21 @@
 name: japanese_learning_app
 description: >
-  A role‑playing Japanese learning app built with Flutter.  This app
+  A role-playing Japanese learning app built with Flutter. This app
   organizes textbook lessons into conversations with furigana, English
-  translations, images and audio.  It is a foundation for future
+  translations, images and audio. It is a foundation for future
   enhancements such as spaced repetition and interactive quizzes.
 version: 0.1.0
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.2
-  audioplayers: ^0.20.1
+  audioplayers: ^5.2.1
   provider: ^6.0.5
-  ruby_text:
-    git:
-      url: https://github.com/Skyost/ruby_text.git
-      ref: main
+  ruby_text: ^3.0.3   # hosted on pub.dev
 
 dev_dependencies:
   flutter_test:
