@@ -1,0 +1,64 @@
+{
+  "lessons": [
+    {
+      "id": "lesson01",
+      "title": "Lesson 1 – Greetings",
+      "conversations": [
+        {
+          "id": "lesson01_conversation01",
+          "title": "Introducing Yourself",
+          "image": "assets/images/lesson01_conversation01.png",
+          "audio": "assets/audio/lesson01_conversation01.mp3",
+          "lines": [
+            {
+              "japanese": "はじめまして。\nわたしは たなか です。",
+              "furigana": "はじめまして。\nわたしは 田中（たなか）です。",
+              "english": "Nice to meet you. I am Tanaka."
+            },
+            {
+              "japanese": "よろしくおねがいします。",
+              "furigana": "よろしく お願（ねが）いします。",
+              "english": "Pleased to meet you."
+            }
+          ],
+          "vocabulary": [
+            {"word": "はじめまして", "meaning": "nice to meet you"},
+            {"word": "わたし", "meaning": "I / me"},
+            {"word": "田中", "meaning": "Tanaka (family name)"},
+            {"word": "よろしくおねがいします", "meaning": "please treat me well"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson02",
+      "title": "Lesson 2 – Shopping",
+      "conversations": [
+        {
+          "id": "lesson02_conversation01",
+          "title": "At the Store",
+          "image": "assets/images/lesson02_conversation01.png",
+          "audio": "assets/audio/lesson02_conversation01.mp3",
+          "lines": [
+            {
+              "japanese": "りんごを ひとつ ください。",
+              "furigana": "リンゴを 一（ひと）つ ください。",
+              "english": "One apple, please."
+            },
+            {
+              "japanese": "はい。\nこれで 100えん です。",
+              "furigana": "はい。\nこれで 百（ひゃく）円（えん）です。",
+              "english": "Here you are. That will be 100 yen."
+            }
+          ],
+          "vocabulary": [
+            {"word": "りんご", "meaning": "apple"},
+            {"word": "ひとつ", "meaning": "one (counter for small items)"},
+            {"word": "ください", "meaning": "please give me"},
+            {"word": "円", "meaning": "yen (currency)"}
+          ]
+        }
+      ]
+    }
+  ]
+}
